@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Docker and Build
+.dockerignore
+!**/Dockerfile
+!**/.dockerignore
+*.log
+*.tar.gz
+
+# Local model weights or caches
+*.gguf
+*.bin
+*.pt
+models/
+Downloads/
+temp/
+tmp/
